@@ -1,0 +1,139 @@
+.user-support-page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.support-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-6);
+}
+
+.support-left {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.title-icon {
+  color: var(--color-accent-green);
+  margin-right: var(--space-2);
+}
+
+/* FAQ */
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.faq-item {
+  border: 1px solid var(--color-background-dark);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.faq-item.open {
+  border-color: var(--color-accent-green);
+}
+
+.faq-question {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: var(--space-4);
+  background: none;
+  border: none;
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  font-weight: 500;
+  color: var(--color-text);
+  text-align: left;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.faq-question:hover {
+  background-color: var(--color-background-light);
+}
+
+.faq-item.open .faq-question {
+  background-color: var(--color-background-light);
+  color: var(--color-accent-green);
+}
+
+.faq-answer {
+  padding: 0 var(--space-4) var(--space-4);
+  background-color: var(--color-background-light);
+}
+
+.faq-answer p {
+  margin: 0;
+  font-size: var(--text-sm);
+  line-height: var(--leading-relaxed);
+}
+
+/* Tickets List */
+.no-tickets {
+  text-align: center;
+  color: var(--color-text-muted);
+  padding: var(--space-6);
+}
+
+.tickets-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.ticket-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-4);
+  background-color: var(--color-background-light);
+  border-radius: var(--radius-md);
+}
+
+.ticket-info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.ticket-info strong {
+  font-size: var(--text-sm);
+  color: var(--color-primary);
+}
+
+.ticket-info span {
+  font-size: var(--text-sm);
+  color: var(--color-text-light);
+}
+
+.ticket-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--space-2);
+}
+
+.ticket-date {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+/* Support Form */
+.support-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+@media (max-width: 1024px) {
+  .support-grid {
+    grid-template-columns: 1fr;
+  }
+}
